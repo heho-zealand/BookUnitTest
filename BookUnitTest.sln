@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookUnitTest", "BookUnitTest\BookUnitTest.csproj", "{23738B30-32E3-4724-BCC5-6CF1E2B659DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookTest", "BookTest\BookTest.csproj", "{97EF5172-ADD6-4FCF-9175-8D0230E884EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23738B30-32E3-4724-BCC5-6CF1E2B659DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23738B30-32E3-4724-BCC5-6CF1E2B659DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23738B30-32E3-4724-BCC5-6CF1E2B659DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23738B30-32E3-4724-BCC5-6CF1E2B659DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97EF5172-ADD6-4FCF-9175-8D0230E884EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97EF5172-ADD6-4FCF-9175-8D0230E884EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97EF5172-ADD6-4FCF-9175-8D0230E884EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97EF5172-ADD6-4FCF-9175-8D0230E884EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
