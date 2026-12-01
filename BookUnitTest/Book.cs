@@ -14,13 +14,13 @@ namespace BookUnitTest
         public string Name {
             get { return _name; }
             set 
-            {
+            {          
                 if (String.IsNullOrWhiteSpace(value))
                     throw new ArgumentException("Name må ikke være Null eller empty");
-                
-                if(value.Length < 2)
+
+                if (value.Length < 2)
                     throw new ArgumentOutOfRangeException("Name skal være minst 2 karakter lang");
-                
+
                 _name = value; 
             } 
         }
@@ -31,8 +31,8 @@ namespace BookUnitTest
             get { return _year; }
             set 
             {
-                if (value < 1100 || value > 2025)
-                    throw new ArgumentOutOfRangeException("Year skal være mellem 1100 og 2025");
+                if (value < 1100 || value > 2027)
+                    throw new ArgumentOutOfRangeException("Year skal være mellem 1100 og 2027");
 
                 _year = value;
             }
